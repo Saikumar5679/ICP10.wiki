@@ -6,6 +6,8 @@ Welcome to the ICP10 wiki!
 
 `TEAM 4-1`
 
+The web service application can be accessed from [here](https://fathomless-lowlands-43316.herokuapp.com/)
+
 The repository is added to the heroku application
 
 ![](https://github.com/Saikumar5679/ICP10/blob/master/Documentation/git%20add%20..JPG)
