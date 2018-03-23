@@ -6,7 +6,7 @@ Welcome to the ICP10 wiki!
 
 `TEAM 4-1`
 
-The web service application can be accessed from [here](https://fathomless-lowlands-43316.herokuapp.com/)
+The web service application that is hosted can be accessed from [here](https://fathomless-lowlands-43316.herokuapp.com/)
 
 The repository is added to the heroku application
 
